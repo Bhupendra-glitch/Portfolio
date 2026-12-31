@@ -35,6 +35,8 @@ const COLORS = {
   line: '#141414',
 };
 
+const RESUME_PDF_PATH = '/assets/aistudio/Bhupendra_Kumar_Sahu_10_7fcf11c7.pdf';
+
 const SectionHeader = ({ title, subtitle }: { title: string; subtitle?: string }) => (
   <div className="mb-12 border-b border-black pb-4 print:hidden">
     <h2 className="font-serif italic text-4xl text-black">{title}</h2>
@@ -122,7 +124,7 @@ export default function App() {
         "Implemented 10+ interactive visualizations, player insights, Fantasy Team Generator, real-time predictions."
       ],
       tags: ["Python", "Streamlit", "Pandas", "Plotly", "Machine Learning", "EDA"],
-      link: "https://github.com/Bhupendra-glitch"
+      link: "https://github.com/Bhupendra-glitch/IPL-Analysis"
     },
     {
       title: "CrediMerge",
@@ -134,7 +136,7 @@ export default function App() {
         "Built using modern full-stack technologies, CrediMerge aims to make financial insights more accessible, transparent, and data-driven."
       ],
       tags: ["Full Stack", "AI / ML", "Financial Analytics", "Risk Simulation", "Credit Health"],
-      link: "https://github.com/Bhupendra-glitch"
+      link: "https://github.com/Bhupendra-glitch/Credimerge"
     },
     {
       title: "PredictDemand",
@@ -147,7 +149,7 @@ export default function App() {
         "Automated demand recommendations and reporting, improving restocking efficiency by 30%+ and reducing manual reporting effort by 70%."
       ],
       tags: ["Python", "Streamlit", "ARIMA", "Exponential Smoothing", "EDA", "BI"],
-      link: "https://github.com/Bhupendra-glitch"
+      link: "https://github.com/Bhupendra-glitch/Predictdemand"
     }
   ];
 
@@ -237,16 +239,16 @@ export default function App() {
 
   const skillGroups = [
     { title: "Languages & Tools", icon: Code2, skills: ["Python", "C++", "Java"] },
-    { title: "Backend & Databases", icon: Database, skills: ["FastAPI", "Node.js", "Express.js", "MySQL", "MongoDB", "Redis", "Kafka"] },
+    { title: "Backend & Databases", icon: Database, skills: ["FastAPI", "Node.js", "Express.js", "MySQL", "MongoDB", "Redis", "Kafka", "HTTP", "Testing & Debugging"] },
     { title: "AI / ML", icon: BrainCircuit, skills: ["Scikit-learn", "TensorFlow", "Keras", "NLP", "Generative AI", "OpenCV"] },
     { title: "Data", icon: LineChart, skills: ["NumPy", "Pandas", "Matplotlib", "Power BI"] },
-    { title: "Cloud & DevOps", icon: Cloud, skills: ["GCP", "Docker", "Kubernetes", "Git", "GitHub"] },
-    { title: "Core", icon: Binary, skills: ["DSA", "OOP", "REST APIs", "MERN Stack"] }
+    { title: "Cloud & DevOps", icon: Cloud, skills: ["GCP", "Docker", "Kubernetes", "Git", "GitHub", "Jenkins", "Nginx", "Firebase"] },
+    { title: "Core", icon: Binary, skills: ["DSA", "OOP", "System Design", "Deployment", "Testing & Debugging"] }
   ];
 
   const scholasticAchievements = [
     {
-      title: "Top 10 Finalist — RaSoR (Ramanujan Society of Research-IIT Madras)",
+      title: "Top 10 Finalist — RaSoR (Ramanujan Society of Research - IIT Madras)",
       description: "Selected among Top 10 out of 420+ participants for the TinyML: Bringing Neural Networks to Microcontrollers research."
     },
     {
@@ -269,9 +271,22 @@ export default function App() {
 
   const experiences = [
     {
+      role: "Open Source Contribution",
+      type: "Open Source",
+      company: "OBLIQ.in",
+      focus: "Open Source Contribution",
+      date: "Apr 2026 – May 2026",
+      bullets: [
+        "Upgraded the project to Next.js 16, improving the website's framework and performance.",
+        "Integrated the contact form with a form service and implemented Lighthouse CI using GitHub Actions.",
+        "Conducted a WCAG 2.1 AA accessibility audit, fixed Lighthouse CI issues, and successfully merged PR #185."
+      ],
+      skills: ["Next.js 16", "GitHub Actions", "Lighthouse CI", "WCAG 2.1 AA", "Open Source"]
+    },
+    {
       role: "Summer Research Intern",
       type: "Internship",
-      company: "Vicharanashala Lab for Education Design – IIT Ropar",
+      company: "Vicharanashala Lab for Education Design, IIT Ropar",
       focus: "Open-Source Research & AI-Driven Educational Technology",
       date: "May 2026 – Jun 2026",
       bullets: [
@@ -280,19 +295,6 @@ export default function App() {
         "Contributed to project research, documentation, testing, and development tasks and explored and worked with open-source repositories, tools, and research materials."
       ],
       skills: ["Open-Source R&D", "Educational Technology", "AI Initiatives", "Python"]
-    },
-    {
-      role: "Data Analytics Project Trainee",
-      type: "Trainee",
-      company: "Consulting & Analytics Club, IIT Guwahati",
-      focus: "Customer Retention Analytics Solution",
-      date: "Apr 2026 – May 2026",
-      bullets: [
-        "Developed an end-to-end Customer Retention Analytics Solution using Python, SQL, and Power BI.",
-        "Performed customer segmentation, cohort analysis, and SQL-driven analysis to identify churn-risk patterns and repeat-purchase trends.",
-        "Built an interactive executive dashboard and proposed data-backed strategies to improve retention and revenue decisions."
-      ],
-      skills: ["Python", "SQL", "Power BI", "Cohort Analysis", "Segmentation"]
     },
     {
       role: "Volunteer",
@@ -353,7 +355,7 @@ export default function App() {
     { name: "Natural Language Processing", ongoing: false },
     { name: "Google Cloud Computing & Generative AI", ongoing: false },
     { name: "RAG", ongoing: true },
-    { name: "LangChain + LangGraph + LLaMA", ongoing: true },
+    { name: "LangChain + LangGraph + LLaMA", ongoing: false },
     { name: "Statsmodels", ongoing: true },
     { name: "Computer Vision", ongoing: false },
     { name: "Computer Networks", ongoing: false }
@@ -391,8 +393,9 @@ export default function App() {
             <a href="#contact" className="hover:text-[#F27D26] hover:underline decoration-2 underline-offset-4 transition-all">Contact</a>
           </div>
           <div className="flex gap-4">
-            <a href="https://github.com/Bhupendra-glitch" target="_blank" rel="noopener noreferrer" className="hover:text-[#F27D26] transition-colors"><Github size={18} /></a>
-            <a href="https://www.linkedin.com/in/bhupendra-sahu-4aa30430b" target="_blank" rel="noopener noreferrer" className="hover:text-[#F27D26] transition-colors"><Linkedin size={18} /></a>
+            <a href="https://github.com/Bhupendra-glitch" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="hover:text-[#F27D26] transition-colors"><Github size={18} /></a>
+            <a href="https://www.linkedin.com/in/bhupendra-sahu-4aa30430b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-[#F27D26] transition-colors"><Linkedin size={18} /></a>
+            <a href="https://leetcode.com/u/Leetbhupendracode/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode Coding Profile" className="hover:text-[#F27D26] transition-colors"><Code2 size={18} /></a>
           </div>
         </div>
       </nav>
@@ -408,7 +411,8 @@ export default function App() {
                 animate={{ opacity: 1, y: 0 }}
                 className="font-mono text-xs uppercase tracking-[0.25em] mb-4 text-[#F27D26] font-semibold"
               >
-                Computer Science &amp; Engineering | Data Science
+                Computer Science &amp; Engineering | Data Science <br className="sm:hidden" />
+                <span className="text-[#141414]/60">Minors: AI &amp; Machine Learning / Robotics</span>
               </motion.p>
               <motion.h1 
                 initial={{ opacity: 0, y: 20 }}
@@ -425,23 +429,34 @@ export default function App() {
                 className="text-lg max-w-lg opacity-85 leading-relaxed"
               >
                 Specializing in <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, and <strong>Generative AI</strong>. 
-                Proven track record in open-source R&amp;D and end-to-end data products with modern Python, Full-Stack &amp; Google Cloud stacks.
+                Proven track record in open-source R&amp;D and end-to-end data products with modern Python, Full-Stack, DevOps &amp; Google Cloud stacks.
               </motion.p>
             </div>
             
-            {/* Quick Stats & Print Command */}
+            {/* Quick Stats & Resume Actions */}
             <div className="flex flex-col items-start lg:items-end gap-6">
               <div className="font-mono text-xs text-left lg:text-right opacity-60 space-y-1">
                 <div className="flex items-center gap-1 lg:justify-end"><Mail size={12} /> bhupendrasahu132004@gmail.com</div>
               </div>
-              <motion.button 
-                onClick={handleDownloadPdf}
-                whileHover={{ scale: 1.05, backgroundColor: COLORS.accent }}
-                whileTap={{ scale: 0.95 }}
-                className="bg-black text-[#E4E3E0] px-8 py-4 flex items-center gap-3 font-mono text-xs uppercase tracking-widest transition-all shadow-lg hover:shadow-xl"
-              >
-                Download Resume <Download size={16} />
-              </motion.button>
+              <div className="flex flex-wrap gap-3">
+                <motion.a 
+                  href={RESUME_PDF_PATH}
+                  download="Bhupendra_Kumar_Sahu_Resume.pdf"
+                  whileHover={{ scale: 1.03, backgroundColor: COLORS.accent }}
+                  whileTap={{ scale: 0.97 }}
+                  className="bg-black text-[#E4E3E0] px-8 py-4 flex items-center gap-3 font-mono text-xs uppercase tracking-widest transition-all shadow-lg hover:shadow-xl"
+                >
+                  Download Resume <Download size={16} />
+                </motion.a>
+                <motion.button 
+                  onClick={handleDownloadPdf}
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.97 }}
+                  className="border border-black bg-white/40 hover:bg-black hover:text-[#E4E3E0] px-5 py-4 flex items-center gap-2 font-mono text-xs uppercase tracking-widest transition-all"
+                >
+                  Print View
+                </motion.button>
+              </div>
             </div>
           </div>
         </header>
@@ -650,12 +665,15 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="flex gap-6 mt-8">
+                <div className="flex flex-wrap gap-4 mt-8">
                   <a href="https://www.linkedin.com/in/bhupendra-sahu-4aa30430b" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest bg-white border border-black px-4 py-2 hover:bg-black hover:text-white transition-all shadow-md">
-                    <Linkedin size={14} /> Linkedin
+                    <Linkedin size={14} /> LinkedIn
                   </a>
                   <a href="https://github.com/Bhupendra-glitch" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest bg-white border border-black px-4 py-2 hover:bg-black hover:text-white transition-all shadow-md">
-                    <Github size={14} /> Github
+                    <Github size={14} /> GitHub
+                  </a>
+                  <a href="https://leetcode.com/u/Leetbhupendracode/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest bg-white border border-black px-4 py-2 hover:bg-black hover:text-white transition-all shadow-md">
+                    <Code2 size={14} /> LeetCode
                   </a>
                 </div>
               </div>
@@ -705,11 +723,13 @@ export default function App() {
           <div>
             <h1 className="text-3xl font-bold uppercase tracking-tight">Bhupendra Kumar Sahu</h1>
             <p className="text-[#F27D26] font-semibold text-sm uppercase tracking-wider font-mono">Computer Science &amp; Engineering | Data Science</p>
+            <p className="text-[10px] font-mono text-black/70 uppercase tracking-wider">Minors: AI &amp; Machine Learning / Robotics</p>
           </div>
           <div className="text-right font-mono text-[10px] space-y-0.5 text-black/80">
             <div>bhupendrasahu132004@gmail.com</div>
             <div>LinkedIn: linkedin.com/in/bhupendra-sahu-4aa30430b</div>
             <div>GitHub: github.com/Bhupendra-glitch</div>
+            <div>Coding: leetcode.com/u/Leetbhupendracode</div>
           </div>
         </div>
 
